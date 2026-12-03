@@ -1,0 +1,11 @@
+[capsule]
+name        = "bytes"
+version     = "0.1.0"
+description = "Pure-Crush binary buffer encoder/decoder (zero capabilities): u8/u16/u32/i64 BE & LE, IEEE-754 f64, full UTF-8 encode/decode, and hex."
+entry       = "src/bytes.crush"
+language    = "crush"
+category    = "library"
+
+[capabilities]
+required = []
+optional = []
